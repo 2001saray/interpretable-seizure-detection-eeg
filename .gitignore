@@ -1,0 +1,19 @@
+# Data: SeizeIT1 is confidential, never upload it
+*.mat
+*.edf
+*.tsv
+*.csv
+*.npy
+*.npz
+*.pkl
+
+# Trained models
+*.pt
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
